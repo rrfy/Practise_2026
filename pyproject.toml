@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-backup-system"
+version = "1.0.0"
+description = "Local deduplicating backup system for a university summer practice project"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Student"}]
+license = {text = "MIT"}
+
+[project.scripts]
+backup-system = "backup_system.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backup_system*"]
